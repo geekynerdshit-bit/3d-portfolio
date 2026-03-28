@@ -1,0 +1,50 @@
+Harshit Johri 
+harshitjohri4026@gmail.com  |  +91 8218124026  |  linkedin.com/in/harshit-johri-03  |  Gurugram, India 
+Full Stack Engineer | Generative AI | Agentic Systems | Azure AI Engineer Associate (AI-102) 
+PROFESSIONAL SUMMARY 
+Full Stack Engineer with 2+ years of production experience building enterprise Generative AI platforms and agentic 
+workflows, particularly for banking and financial services. Proficient in LangChain, LangGraph, AutoGen, RAG/CRAG 
+pipelines, prompt engineering, and AI safety guardrails. Strong backend expertise in Node.js, NestJS, Python, and FastAPI, 
+with hands-on experience integrating OpenAI, Azure OpenAI, Google Generative AI, and NVIDIA NIM. Azure AI Engineer 
+Associate certified. 
+WORK EXPERIENCE 
+Full Stack Engineering Senior Analyst (Generative AI) | Accenture | Gurugram, India  Sept 2025 – Present 
+• Architected enterprise Generative AI platforms for banking clients; designed agentic workflows using LangChain, 
+LangGraph, AutoGen, and n8n. 
+• Built backend microservices and secure REST APIs in Node.js, NestJS, and Python; integrated OpenAI, Google 
+Generative AI, and NVIDIA NIM LLM providers. 
+• Implemented AI safety guardrails and hallucination mitigation to reduce unsafe outputs in regulated financial workflows. 
+• Optimized RAG retrieval precision via embedding tuning and vector similarity threshold calibration, improving response 
+relevance by ~25%. 
+• Designed tool-calling and MCP-style integrations connecting LLMs to live enterprise data sources, APIs, and legacy 
+systems. 
+Full Stack Engineering Analyst (Backend & Generative AI) | Accenture | Gurugram, India  Oct 2023 – Sept 2025 
+• Designed and developed backend services using Node.js, NestJS, Express.js, and Python; built RESTful APIs with 
+authentication, caching, and distributed system patterns. 
+• Implemented RAG and CRAG pipelines: document ingestion, chunking, embedding, vector retrieval (Milvus, Qdrant, 
+Pinecone, Elasticsearch), and LLM response generation using LangChain. 
+• Optimized databases across PostgreSQL, Oracle, MongoDB, and Redis to support high-throughput AI workloads. 
+• Supported CI/CD pipelines and containerized deployments via Docker and Jenkins; applied prompt engineering 
+strategies (few-shot, zero-shot, chain-of-thought). 
+KEY PROJECT 
+Enterprise Generative AI Platform  
+• Built a multi-agent platform using LangGraph and AutoGen for RAG-based document Q&A over structured and 
+unstructured enterprise data. 
+• Integrated Azure OpenAI with embedding pipelines (text-embedding-ada-002); enforced AI safety guardrails including 
+grounding checks, hallucination monitoring, and fallback logic. 
+TECHNICAL SKILLS 
+ 
+Languages: Python, JavaScript, TypeScript 
+Frameworks: Node.js, NestJS, Express.js, FastAPI, React.js 
+Generative AI: LLMs, LangChain, LangGraph, AutoGen, RAG, CRAG, Prompt Engineering, Agentic AI, AI Guardrails, 
+Function Calling, MCP 
+LLM Providers: OpenAI, Azure OpenAI, Google Generative AI, NVIDIA NIM, HuggingFace 
+Vector Databases: Milvus, Qdrant, Pinecone, Elasticsearch, FAISS, Azure AI Search 
+Databases: PostgreSQL, Oracle, MongoDB, Redis 
+Architecture: Microservices, REST APIs, Authentication & Authorization, Caching, Distributed Systems 
+Cloud & DevOps: Azure AI Services, Docker, Jenkins, Git, GitHub, Postman, Rancher 
+EDUCATION 
+Bachelor of Technology in Computer Science and Engineering  |  Vellore Institute of Technology, India  |  2019 – 
+2023 
+CERTIFICATIONS 
+Microsoft Certified: Azure AI Engineer Associate (AI-102) 
